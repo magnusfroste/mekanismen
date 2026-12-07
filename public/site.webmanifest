@@ -1,0 +1,29 @@
+{
+  "name": "Mekanismen – kugghjul, remmar och spakar, teknik åk 4–6",
+  "short_name": "Mekanismen",
+  "description": "Kugghjul, remmar, kedjor och spakar i teknik åk 4–6: åt vilket håll hjulen snurrar och hur mekanismer överför och förstärker en kraft.",
+  "lang": "sv",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FBF7EF",
+  "theme_color": "#FBF7EF",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

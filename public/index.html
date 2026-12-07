@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Mekanismen – kugghjul, remmar och spakar, teknik åk 4–6</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-07">
+<meta name="description" content="Kugghjul, remmar, kedjor och spakar i teknik åk 4–6: åt vilket håll hjulen snurrar och hur mekanismer överför och förstärker en kraft. Frågorna läses upp med förinspelad röst.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="startskarm">
+  <div class="startinre">
+    <div id="startkotte" aria-hidden="true"></div>
+    <h1>Mekanismen</h1>
+    <p class="starttext">Hur får kugghjul, remmar och spakar saker att röra sig? Läs frågan, lyssna om du vill, och tryck på svaret som stämmer. Nivå 1 handlar om kugghjul och åt vilket håll de snurrar. Nivå 2 handlar om remmar och kedjor. Nivå 3 handlar om hur en mekanism kan göra en kraft större. Ett fel kostar inget: du får en ledtråd, och efter två försök lyser rätt svar.</p>
+    <button id="spela" class="play" type="button">Spela</button>
+    <p class="starttext liten">Åk 4–6, teknik. En runda tar ungefär fem minuter.</p>
+    <div class="larare">
+      <h2>För dig som är vuxen</h2>
+      <p><strong>Lgr22, teknik åk 4–6:</strong> ”Föremål som innehåller rörliga delar och hur de rörliga delarna är sammanfogade med hjälp av olika mekanismer för att överföra och förstärka krafter.” (TK.4-6.2.2)</p>
+      <p>Appen tränar mekanismer i tre nivåer med fem uppgifter i varje: först kugghjul – att hjul i ingrepp snurrar åt olika håll, att varje hjul i en rad byter håll och vad kuggtal betyder för varvtalet – sedan remmar och kedjor, där rak rem ger samma håll, korsad rem byter håll och en kedja griper tag i tänder i stället för att slira, och sist hur en mekanism förstärker en kraft: hävstångens längre arm, den fasta rullen som bara byter riktning, den rörliga rullen som halverar kraften och ett litet hjul som driver ett stort. Varje svar följs av en förklaring som skrivs och läses upp.</p>
+      <p>Alla bilder ritas i koden – inga foton, inga figurer från andra. Frågorna läses upp med förinspelad röst och står också skrivna, så appen fungerar med ljudet avstängt. Inga konton, ingen reklam, inga länkar ut och inga uppgifter om barn.</p>
+      <p class="rost">Röst: omni (Shipholms rösttjänst). Fakta: Lgr22 teknik och NE:s skolmaterial om enkla maskiner.</p>
+    </div>
+    <p class="version">Version 1 · uppdaterad 2026-12-07</p>
+  </div>
+</div>
+
+<header id="hud" hidden>
+  <button id="nivaKnapp" type="button" aria-label="Byt nivå">Kugghjul</button>
+  <span class="stjarna" aria-hidden="true">★</span><span id="stjarnText" aria-label="stjärnor i denna nivå">0</span>
+  <span id="prickar" aria-hidden="true"></span>
+  <button id="ljud" type="button" aria-label="Stäng av ljudet" aria-pressed="true">🔊</button>
+</header>
+
+<main id="spel" hidden>
+  <p id="fragText" aria-live="polite"></p>
+  <div id="scen">
+    <canvas id="duk" role="img" aria-label="Tecknad bild: kugghjul, remskivor eller en spak som visar frågan"></canvas>
+    <div id="kotte" aria-hidden="true"></div>
+  </div>
+  <div id="svar"></div>
+  <p id="svarText" aria-live="polite"></p>
+</main>
+
+<div id="ruta" hidden>
+  <div class="ruteinre">
+    <div id="rutaKotte" aria-hidden="true"></div>
+    <p id="rutaText"></p>
+    <p id="rutaSiffra"></p>
+    <button id="rutaKnapp" type="button" aria-label="Fortsätt">▶</button>
+  </div>
+</div>
+
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
